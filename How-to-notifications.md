@@ -1,6 +1,7 @@
 **# Notifications how-to**
 
 This is a how-to to get you any type of notifications to your android phone:
+
 Note: This project is work-in-progress and you might discover plenty of bugs/errors.
 
 If you are still interested and want to give me feedback, follow these steps:
@@ -11,7 +12,8 @@ Download the android app from here.
 
 Note: I haven't bothered to put it in the play store yet.
 So you have to install it manually by downloading + installing it on your android phone.
-depending on your version of android you have to allow installing from "Unknown sources" somewhere in the settings.
+
+Depending on your version of android you have to allow installing from "Unknown sources" somewhere in the settings.
 
 ## Step 2:
 
@@ -25,26 +27,33 @@ This should register you.
 
 Leave me a PM here with your username so I can unlock your account for the api.
 I'll respond with your generated password for the api as soon as I can.
-Also, you will find in the app a "chat room" totally just for you. note down the chatname "chatid"
+Also, you will find in the app a "chat room" totally just for you.
+
+Note down the chatname "chatid"
 
 ## Step 4:
 
 When you have received my message, try to curl the api endpoint like this:
 
-parameters:
+Parameters:
+
 
 username: the username you registered in the app
+
 password: the password you received from me
+
 message: the message you want to send
+
+
 chatid: the name of your room
 
 e.g
 
-curl -X POST "gchat.ddns.net:5002/gchat?username=<USERNAME>&password=<PASSWORD>&message=test&chatid=<CHATID>"
+curl -X POST "gchat.ddns.net:5002/gchat?username=**<USERNAME>**&password=**<PASSWORD>**&message=test&chatid=<CHATID>"
 
-afterwards your android phone should give you a notification everytime you run the command.
+Afterwards your android phone should give you a notification everytime you run the command.
 
-now if you want to get notified about some pihole statistic, you could create a python script like this:
+Now if you want to get notified about some pihole statistic, create a python script like this:
 
 `#!/usr/bin/env python3.6
 
@@ -71,6 +80,7 @@ Discover the summary at:
 to get the json object you want and change the script as needed.
 
 Now this should already give you an idea how to use the notification endpoint.
+
 If you want to get notified regularly at specific times, just put above python script in a crontab like this:
 
 On your linux machine:
