@@ -27,7 +27,9 @@ This should register you.
 
 Leave me a PM here with your username so I can unlock your account for the api.
 I'll respond with your generated password for the api as soon as I can.
-Also, you will find in the app a "chat room" totally just for you.
+
+Create a chat by clicking on the 3 dots in the right upperhand corner und choose "new chat"
+Type in your desired name and click on "create"
 
 Note down the chatname "chatid"
 
