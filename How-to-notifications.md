@@ -25,7 +25,7 @@ This should register you.
 
 ## Step 3:
 
-Leave me a PM here with your username so I can unlock your account for the api.
+Leave me a PM on reddit with your username so I can unlock your account for the api.
 I'll respond with your generated password for the api as soon as I can.
 
 Create a chat by clicking on the 3 dots in the right upperhand corner und choose "new chat"
