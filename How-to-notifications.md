@@ -49,13 +49,14 @@ chatid: the name of your room
 
 e.g
 
-curl -X POST "gchat.ddns.net:5002/gchat?username=**<USERNAME>**&password=**<PASSWORD>**&message=test&chatid=<CHATID>"
+`curl -X POST "gchat.ddns.net:5002/gchat?username=<USERNAME>&password=<PASSWORD>&message=test&chatid=<CHATID>"`
 
 Afterwards your android phone should give you a notification everytime you run the command.
 
 Now if you want to get notified about some pihole statistic, create a python script like this:
 
-`#!/usr/bin/env python3.6
+```
+#!/usr/bin/env python3.6
 
 import json
 from urllib.request import urlopen
@@ -68,10 +69,10 @@ data=urlopen(url)
 outputdata=data.read().decode('utf-8')
 parsed_json=json.loads(outputdata)
 
-posturl='http://gchat.ddns.net:5002/gchat?username=**<username>**&password=**<PW>**&message={}{}&chatid=testchat'.format('ads_percentage_today: ', parsed_json['ads_percentage_today'])
+posturl='http://gchat.ddns.net:5002/gchat?username=<username>&password=<PW>&message={}{}&chatid=testchat'.format('ads_percentage_today: ', parsed_json['ads_percentage_today'])
 
 r = requests.post(posturl)
-`
+```
 
 This will give you the "ads_percentage_today" as a notification.
 
