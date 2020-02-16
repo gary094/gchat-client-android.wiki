@@ -29,6 +29,7 @@ Leave me a PM on reddit with your username so I can unlock your account for the 
 I'll respond with your generated password for the api as soon as I can.
 
 Create a chat by clicking on the 3 dots in the right upperhand corner und choose "new chat"
+
 Type in your desired name and click on "create"
 
 Note down the chatname "chatid"
