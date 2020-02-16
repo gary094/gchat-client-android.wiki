@@ -93,3 +93,5 @@ and add a new crontab with the python script:
 
 save and exit the crontab editor.
 This crontab is now scheduled to run the python script everyday at 18 o'clock
+
+If you have any more question please do not hesitate to contact me.
