@@ -25,7 +25,7 @@ This should register you.
 
 ## Step 3:
 
-Leave me a PM on reddit with your username so I can unlock your account for the api.
+Leave me a email at gsoft.gchat@gmail.com with your username so I can unlock your account for the api.
 I'll respond with your generated password for the api as soon as I can.
 
 Create a chat by clicking on the 3 dots in the right upperhand corner und choose "new chat"
@@ -59,7 +59,7 @@ Afterwards your android phone should give you a notification everytime you run t
 Now if you want to get notified about some pihole statistic, create a python script like this:
 
 ```
-#!/usr/bin/env python3.6
+#!/usr/bin/python3.5
 
 import json
 from urllib.request import urlopen
