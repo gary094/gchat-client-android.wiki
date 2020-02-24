@@ -20,7 +20,8 @@ Type in whatever username you like and click on "CONNECT"
 
 Create a chat by clicking on the 3 dots in the right upperhand corner und choose "new chat".
 
-A dialog will popup where you can enter your desired chatname
+A dialog will popup where you can enter your desired chatname.
+
 You can leave the second line empty. It can be utilized to add more members to a chatroom later on.
 
 Note down the chatname **"chatid"**
