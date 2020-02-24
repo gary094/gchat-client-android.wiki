@@ -74,7 +74,7 @@ outputdata=data.read().decode('utf-8')
 parsed_json=json.loads(outputdata)
 
 header = {'Content-Type': 'application/json'}
-message = {'operationType': 'SENDTO', 'username': 'your username', 'message': 'your message', 'your chat id': 'testchat', 'password': 'your password', 'notifyself': 'true'}
+message = {'username': 'your username', 'message': 'your message', 'your chat id': 'testchat', 'password': 'your password', 'notifyself': 'true'}
 
 posturl = ('http://gchat.ddns.net:5002/gchat')
 
