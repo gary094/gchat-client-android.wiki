@@ -8,7 +8,7 @@ If you are still interested and want to give me feedback, follow these steps:
 
 ## Step 1:
 
-Download the android app from the appstore
+Download the [android app](https://play.google.com/store/apps/details?id=com.gerhard.android.gchat&hl=de) from the appstore
 
 ## Step 2:
 
