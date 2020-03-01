@@ -53,6 +53,8 @@ Create a json file named like this: post-request.json
 }
 ```
 
+and then use cURL to post to the chat endpoint
+
 `curl -H "Content-Type: application/json" -d '@post-request.json' "gchat.ddns.net:5002/gchat"`
 
 Afterwards your android phone should receive a notification everytime you run the command.
