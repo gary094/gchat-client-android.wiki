@@ -34,7 +34,7 @@ Parameters:
 
 **username**: the username you registered in the app
 
-**password**: the password you received from me
+**password**: the password you entered
 
 **message**: the message you want to send
 
