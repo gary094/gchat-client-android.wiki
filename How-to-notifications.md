@@ -59,6 +59,8 @@ and then use cURL to post to the chat endpoint
 
 Afterwards your android phone should receive a notification everytime you run the command.
 
+Optional## 
+
 Now if you want to get notified about some pihole statistic, create a python script like this:
 
 ```
