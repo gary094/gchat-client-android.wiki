@@ -57,6 +57,10 @@ and then use cURL to post to the chat endpoint
 
 `curl -d '@post-request.json' "gchat.ddns.net:5002/gchat"`
 
+You can also do this in a single line:
+
+`curl -d '{ "username":"your username", "password":"your password", "chatid":"your chat id", "message":"your message" }' "http://gchat.ddns.net:5002/gchat"`
+
 Afterwards your android phone should receive a notification everytime you run the command.
 
 ## Optional:
