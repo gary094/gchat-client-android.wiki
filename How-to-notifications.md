@@ -6,7 +6,7 @@ Note: This project is work-in-progress and you might discover bugs/errors.
 
 For any questions or feedback contact me at gsoft.gchat@gmail.com
 
-Steps to take for setup:
+Watch [this 39 second video tutorial](https://youtu.be/rN3CFGwPDA0) for setup or follow these steps:
 
 ## Step 1:
 
