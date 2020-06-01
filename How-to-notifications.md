@@ -2,9 +2,9 @@
 
 This is a how-to to get you any type of notifications to your android phone:
 
-Note: This project is work-in-progress and you might discover plenty of bugs/errors.
+Note: This project is work-in-progress and you might discover bugs/errors.
 
-If you are still interested and want to give me feedback contact me at gsoft.gchat@gmail.com
+For any questions or feedback contact me at gsoft.gchat@gmail.com
 
 Steps to take for setup:
 
