@@ -30,7 +30,7 @@ Note down the chatname **"chatid"**
 
 ## Step 4:
 
-Try to curl the api endpoint like this:
+Using the api endpoint:
 
 Parameters:
 
@@ -55,7 +55,7 @@ Create a json file named like this: post-request.json
 }
 ```
 
-and then use cURL to post to the chat endpoint
+and then use cURL (or any other utility to send http requests) to post to the chat endpoint
 
 `curl -d '@post-request.json' "gchat.ddns.net:5002/gchat"`
 
